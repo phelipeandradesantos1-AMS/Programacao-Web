@@ -1,0 +1,120 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    padding: 30px 15px;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    color: white;
+    background: linear-gradient(135deg, #101020, #252044);
+}
+
+h1 {
+    color: #ffd700;
+    margin-bottom: 35px;
+    letter-spacing: 3px;
+}
+
+#jogo {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.carta {
+    width: 280px;
+    min-height: 390px;
+    padding: 20px;
+    background: linear-gradient(145deg, #292944, #171729);
+    border: 2px solid #d4af37;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px #0008;
+}
+
+.carta h2 {
+    color: #ffd700;
+    margin-bottom: 15px;
+}
+
+.carta img {
+    width: 100%;
+    height: 170px;
+    object-fit: contain;
+    margin-bottom: 15px;
+}
+
+.atributos p {
+    background: #383853;
+    padding: 10px;
+    margin: 7px 0;
+    border-radius: 7px;
+}
+
+button {
+    background: #d4af37;
+    color: #171717;
+    border: none;
+    padding: 12px 22px;
+    margin: 8px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #ffe27a;
+    transform: scale(1.04);
+}
+
+#botoes-atributos {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin: 25px auto;
+}
+
+#placar {
+    margin: 20px;
+    color: #ffd700;
+}
+
+#resultado {
+    margin-top: 15px;
+    font-size: 18px;
+}
+
+@media (max-width: 650px) {
+    #jogo {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .carta {
+        width: min(100%, 320px);
+    }
+
+    #botoes-atributos {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    #botoes-atributos button {
+        width: 220px;
+    }
+}
+#dados-jogador img,
+#dados-bot img {
+    width: 100%;
+    height: 280px;
+    object-fit: contain;
+    border-radius: 10px;
+}

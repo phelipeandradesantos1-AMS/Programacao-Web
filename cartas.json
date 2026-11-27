@@ -1,0 +1,31 @@
+
+[
+    {
+        "nome": "Dragão",
+        "imagem": "imagens/dragao.png",
+        "forca": 100,
+        "velocidade": 70,
+        "inteligencia": 90
+    },
+    {
+        "nome": "Fênix",
+        "imagem": "imagens/fenix.png",
+        "forca": 80,
+        "velocidade": 100,
+        "inteligencia": 95
+    },
+    {
+        "nome": "Tubarão",
+        "imagem": "imagens/tubarao.png",
+        "forca": 90,
+        "velocidade": 85,
+        "inteligencia": 65
+    },
+    {
+        "nome": "Lobo",
+        "imagem": "imagens/lobo.png",
+        "forca": 75,
+        "velocidade": 95,
+        "inteligencia": 80
+    }
+]
